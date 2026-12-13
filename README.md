@@ -6,8 +6,9 @@ Tankerkönig-style fuel prices for the UK. Uses the government's statutory **Fue
 
 ## 1. Get API credentials
 
-1. Go to https://www.developer.fuel-finder.service.gov.uk and sign in with GOV.UK One Login.
-2. Register as an **Information Recipient**. You get a **Client ID** and **Client secret**.
+1. Open the GOV.UK guide: https://www.gov.uk/guidance/access-the-latest-fuel-prices-and-forecourt-data-via-api-or-email and press **Start now** (it goes to https://www.developer.fuel-finder.service.gov.uk/access-latest-fuelprices).
+2. Sign in or create a **GOV.UK One Login**, then register as an **Information Recipient** and create an application. That gives you a **Client ID** and **Client secret**.
+3. Stuck? Contact the Fuel Finder team: https://www.gov.uk/guidance/fuel-finder/help-and-support
 
 Limits are 120 requests/min and 10,000/day. This integration uses roughly 60–100 a day per configured area.
 

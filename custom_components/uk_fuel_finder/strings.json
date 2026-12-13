@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Fuel Finder API credentials",
-        "description": "Register as an information recipient at developer.fuel-finder.service.gov.uk (GOV.UK One Login) to get a client ID and secret.",
+        "description": "Get a client ID and secret from www.developer.fuel-finder.service.gov.uk/access-latest-fuelprices (sign in with GOV.UK One Login, register as an Information Recipient, create an application).",
         "data": { "client_id": "Client ID", "client_secret": "Client secret" }
       },
       "location": {
