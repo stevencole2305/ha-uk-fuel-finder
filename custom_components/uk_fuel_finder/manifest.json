@@ -1,14 +1,14 @@
 {
   "domain": "uk_fuel_finder",
   "name": "UK Fuel Finder",
-  "codeowners": [],
+  "codeowners": ["@stevencole2305"],
   "config_flow": true,
   "dependencies": ["http"],
   "after_dependencies": ["frontend"],
-  "documentation": "https://www.gov.uk/guidance/access-the-latest-fuel-prices-and-forecourt-data-via-api-or-email",
+  "documentation": "https://github.com/stevencole2305/ha-uk-fuel-finder",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/",
+  "issue_tracker": "https://github.com/stevencole2305/ha-uk-fuel-finder/issues",
   "requirements": [],
   "version": "1.0.0"
 }

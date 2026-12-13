@@ -13,7 +13,7 @@ Limits are 120 requests/min and 10,000/day. This integration uses roughly 60–1
 
 ## 2. Install
 
-**HACS:** HACS → ⋮ → Custom repositories → add this repo as *Integration* → install **UK Fuel Finder** → restart.
+**HACS:** HACS → ⋮ → Custom repositories → add `https://github.com/stevencole2305/ha-uk-fuel-finder` as *Integration* → install **UK Fuel Finder** → restart.
 
 **Manual:** copy `custom_components/uk_fuel_finder` into `/config/custom_components/` → restart.
 

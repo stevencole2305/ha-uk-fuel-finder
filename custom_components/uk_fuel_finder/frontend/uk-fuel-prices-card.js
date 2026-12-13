@@ -491,7 +491,7 @@ if (!customElements.get("uk-fuel-prices-card")) {
     name: "UK Fuel Prices",
     description: "Forecourt prices from the UK Fuel Finder integration",
     preview: true,
-    documentationURL: "https://github.com/",
+    documentationURL: "https://github.com/stevencole2305/ha-uk-fuel-finder",
   });
   console.info(`%c UK-FUEL-PRICES-CARD %c ${CARD_VERSION} `, "background:#00539f;color:#fff", "background:#ddd;color:#000");
 }
