@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Fuel Finder API credentials",
+        "description": "Register as an information recipient at developer.fuel-finder.service.gov.uk (GOV.UK One Login) to get a client ID and secret.",
+        "data": { "client_id": "Client ID", "client_secret": "Client secret" }
+      },
+      "location": {
+        "title": "Search area",
+        "description": "Pick the centre and radius to search for forecourts. Fetching the national station list can take 20–30 seconds.",
+        "data": { "name": "Name", "location": "Location", "fuel_types": "Fuel types" }
+      },
+      "stations": {
+        "title": "Choose stations",
+        "description": "{count} forecourts found, nearest first.",
+        "data": { "stations": "Stations" }
+      },
+      "reauth_confirm": {
+        "title": "Re-enter Fuel Finder credentials",
+        "data": { "client_id": "Client ID", "client_secret": "Client secret" }
+      }
+    },
+    "error": {
+      "invalid_auth": "Credentials were rejected by Fuel Finder.",
+      "cannot_connect": "Could not reach the Fuel Finder API.",
+      "no_stations": "No open forecourts found in that radius. Try a bigger radius.",
+      "no_selection": "Pick at least one station."
+    },
+    "abort": {
+      "already_configured": "This location is already set up.",
+      "reauth_successful": "Credentials updated."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "UK Fuel Finder options",
+        "data": {
+          "location": "Search area",
+          "fuel_types": "Fuel types",
+          "scan_interval": "Update interval",
+          "reselect_stations": "Pick stations again"
+        }
+      },
+      "stations": {
+        "title": "Choose stations",
+        "description": "{count} forecourts found, nearest first.",
+        "data": { "stations": "Stations" }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the Fuel Finder API.",
+      "no_stations": "No open forecourts found in that radius.",
+      "no_selection": "Pick at least one station."
+    }
+  }
+}
